@@ -13,6 +13,7 @@
  */
 package woowz.wvirus.two;
 
+import woowz.wvirus.two.init.Wvirus2ModTabs;
 import woowz.wvirus.two.init.Wvirus2ModItems;
 import woowz.wvirus.two.init.Wvirus2ModBlocks;
 
@@ -43,7 +44,7 @@ public class Wvirus2Mod {
 	private static int messageID = 0;
 
 	public Wvirus2Mod() {
-
+		Wvirus2ModTabs.load();
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
 		Wvirus2ModBlocks.REGISTRY.register(bus);
 		Wvirus2ModItems.REGISTRY.register(bus);

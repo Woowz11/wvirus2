@@ -1,5 +1,15 @@
 {
+  "itemGroup.tabcategorynaturalitems": "naturalitems",
+  "item.wvirus_2.item_soil_small": "Маленькая Горсть Почвы",
+  "item.wvirus_2.item_soil": "Горсть Почвы",
+  "itemGroup.tabcategorytoolsweaponscloths": "toolsweaponscloths",
+  "itemGroup.tabcategoryfood": "food",
+  "itemGroup.tabcategorydebug": "debug",
   "block.wvirus_2.block_soil": "Почва",
-  "item.wvirus_2.soilitemsmall": "Little Handful of Soil",
-  "item.wvirus_2.item_soil": "Handful of Soil"
+  "itemGroup.tabcategorytrash": "trash",
+  "itemGroup.tabcategorymonsters": "monsters",
+  "itemGroup.tabcategoryotherblocks": "otherblocks",
+  "itemGroup.tabcategoryartificialblock": "artificialblock",
+  "itemGroup.tabcategorynaturalblock": "naturalblock",
+  "itemGroup.tabcategoryotheritems": "otheritems"
 }

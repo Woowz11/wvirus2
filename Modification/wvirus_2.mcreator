@@ -39,20 +39,120 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_1"
+    },
+    {
+      "name": "Categorynaturalblock",
+      "type": "tab",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categorynaturalblock"
+    },
+    {
+      "name": "Categoryartificialblock",
+      "type": "tab",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categoryartificialblock"
+    },
+    {
+      "name": "Categorynaturalitems",
+      "type": "tab",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categorynaturalitems"
+    },
+    {
+      "name": "Categorytrash",
+      "type": "tab",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categorytrash"
+    },
+    {
+      "name": "Categoryfood",
+      "type": "tab",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categoryfood"
+    },
+    {
+      "name": "Categorytoolsweaponscloths",
+      "type": "tab",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categorytoolsweaponscloths"
+    },
+    {
+      "name": "Categorymonsters",
+      "type": "tab",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categorymonsters"
+    },
+    {
+      "name": "Categoryotheritems",
+      "type": "tab",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categoryotheritems"
+    },
+    {
+      "name": "Categoryotherblocks",
+      "type": "tab",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categoryotherblocks"
+    },
+    {
+      "name": "Categorydebug",
+      "type": "tab",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "categorydebug"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.wvirus_2.block_soil": "Почва",
+      "itemGroup.tabcategorynaturalitems": "naturalitems",
       "item.wvirus_2.item_soil_small": "Маленькая Горсть Почвы",
-      "item.wvirus_2.item_soil": "Горсть Почвы"
+      "item.wvirus_2.item_soil": "Горсть Почвы",
+      "itemGroup.tabcategorytoolsweaponscloths": "toolsweaponscloths",
+      "itemGroup.tabcategoryfood": "food",
+      "itemGroup.tabcategorydebug": "debug",
+      "block.wvirus_2.block_soil": "Почва",
+      "itemGroup.tabcategorytrash": "trash",
+      "itemGroup.tabcategorymonsters": "monsters",
+      "itemGroup.tabcategoryotherblocks": "otherblocks",
+      "itemGroup.tabcategoryartificialblock": "artificialblock",
+      "itemGroup.tabcategorynaturalblock": "naturalblock",
+      "itemGroup.tabcategoryotheritems": "otheritems"
     },
     "en_us": {
-      "block.wvirus_2.block_soil": "Soil",
+      "itemGroup.tabcategorynaturalitems": "naturalitems",
       "item.wvirus_2.item_soil_small": "Little Handful of Soil",
-      "item.wvirus_2.item_soil": "Handful of Soil"
+      "item.wvirus_2.item_soil": "Handful of Soil",
+      "itemGroup.tabcategorytoolsweaponscloths": "toolsweaponscloths",
+      "itemGroup.tabcategoryfood": "food",
+      "itemGroup.tabcategorydebug": "debug",
+      "block.wvirus_2.block_soil": "Soil",
+      "itemGroup.tabcategorytrash": "trash",
+      "itemGroup.tabcategorymonsters": "monsters",
+      "itemGroup.tabcategoryotherblocks": "otherblocks",
+      "itemGroup.tabcategoryartificialblock": "artificialblock",
+      "itemGroup.tabcategorynaturalblock": "naturalblock",
+      "itemGroup.tabcategoryotheritems": "otheritems"
     }
   },
   "foldersRoot": {
