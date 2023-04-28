@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "wvirus_2:item_soil"
+    }
+  ],
+  "result": {
+    "item": "wvirus_2:soilitemsmall",
+    "count": 4
+  }
+}

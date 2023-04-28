@@ -1,9 +1,59 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Dirt",
+      "type": "block",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_soil"
+    },
+    {
+      "name": "Soilitem",
+      "type": "item",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_soil"
+    },
+    {
+      "name": "Soilitemsmall",
+      "type": "item",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_soil_small"
+    },
+    {
+      "name": "Craft0",
+      "type": "recipe",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_0"
+    },
+    {
+      "name": "Craft1",
+      "type": "recipe",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_1"
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
-    "en_us": {}
+    "ru_ru": {
+      "block.wvirus_2.block_soil": "Почва",
+      "item.wvirus_2.item_soil_small": "Маленькая Горсть Почвы",
+      "item.wvirus_2.item_soil": "Горсть Почвы"
+    },
+    "en_us": {
+      "block.wvirus_2.block_soil": "Soil",
+      "item.wvirus_2.item_soil_small": "Little Handful of Soil",
+      "item.wvirus_2.item_soil": "Handful of Soil"
+    }
   },
   "foldersRoot": {
     "name": "~",

@@ -13,6 +13,9 @@
  */
 package woowz.wvirus.two;
 
+import woowz.wvirus.two.init.Wvirus2ModItems;
+import woowz.wvirus.two.init.Wvirus2ModBlocks;
+
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 
@@ -42,6 +45,8 @@ public class Wvirus2Mod {
 	public Wvirus2Mod() {
 
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+		Wvirus2ModBlocks.REGISTRY.register(bus);
+		Wvirus2ModItems.REGISTRY.register(bus);
 
 	}
 
