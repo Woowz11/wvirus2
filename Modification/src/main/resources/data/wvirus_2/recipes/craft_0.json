@@ -2,16 +2,16 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "item": "wvirus_2:soilitemsmall"
+      "item": "wvirus_2:item_soil_small"
     },
     {
-      "item": "wvirus_2:soilitemsmall"
+      "item": "wvirus_2:item_soil_small"
     },
     {
-      "item": "wvirus_2:soilitemsmall"
+      "item": "wvirus_2:item_soil_small"
     },
     {
-      "item": "wvirus_2:soilitemsmall"
+      "item": "wvirus_2:item_soil_small"
     }
   ],
   "result": {
